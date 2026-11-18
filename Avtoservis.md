@@ -1,0 +1,3 @@
+Avtoservis je podjetje, ki se ukvarja s servisiranjem in vzdrževanjem osebnih vozil. Strankam zagotavlja kakovostne, hitre in cenovno dostopne storitve.
+Podjetje ponuja menjavo olja, pnevmatik, zavor, redne servise in diagnostiko vozil. Njegova vizija je strankam olajšati vzdrževanje vozil ter omogočiti enostavno spletno naročanje na servis.
+Podjetje je nastalo z željo po zagotavljanju zanesljivih servisnih storitev in preglednega poslovanja. Svoje storitve želi nenehno izboljševati ter graditi dolgoročno zaupanje strank.
